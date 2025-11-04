@@ -1,0 +1,39 @@
+body{
+    margin: 190px;
+
+    display:flex;
+    align-items: center;
+    text-align: center;
+    background-color: black;
+    overflow: hidden;
+}
+.image-container{
+    position: relative;
+    width: 200px;
+    height: 200px;
+    transform-style:preserve-3d;
+    transform:perspective(1000px)rotateY(0deg);
+    transition:transform 0.7s;
+
+    }
+    .image-container span{
+        position:absolute;
+        top: 0;
+        width: 100%;
+        left: 0;
+        transform: rotateY(calc(var(--i)*45deg)) translateZ(400px)
+    }
+    .image-container span img{
+        left:0;
+    top:0;
+    width: 100%;
+
+    }
+    .btn-container{
+        position: relative;
+        width:50%;
+        justify-content: space-between;
+    }.btn{
+        position: absolute;
+        bottom: -80px;
+    }
